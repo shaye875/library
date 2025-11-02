@@ -12,5 +12,4 @@ class User:
             print("is not avaible")
     def return_book(self,book):
         self.borrowed_books.remove(book)
-us = User(34,"avi")
-us.borrow_book(b1)
+
